@@ -1,0 +1,22 @@
+{
+  "name": "homework_7",
+  "version": "1.0.0",
+  "description": "ini deskripsi project nya",
+  "type": "module",
+  "scripts": {
+    "coba": "mocha test --recursive --timeout 5000 --reporter spec",
+    "test": "npm run coba",
+    "test:html": "mocha test --recursive --reporter mocha-simple-html-reporter --reporter-options output=report.html",
+    "test:watch": "mocha tests --recursive --watch --reporter spec",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.1",
+    "ajv": "^8.12.0"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "chai": "^4.3.8",
+    "mocha-simple-html-reporter": "^2.0.0"
+  }
+}
